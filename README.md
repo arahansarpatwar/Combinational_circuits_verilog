@@ -16,10 +16,10 @@ Each folder contains the source code, testbench, simulation waveform and elabora
 ## BCD Adder Results
 
 ### Elaborated Schematic
-![Schematic](4.BCD_adder_behav/bcd_schematic_behavioural_type.png)
+![BCD adder elaborated schematic](Verilog-Adders%28GITHUB%29/4.BCD_adder_behav/bcd_schematic_behavioural_type.png)
 
 ### Simulation Waveform
-![Simulation_Waveform](4.BCD_adder_behav/bcd_simulation.png)
+![BCD adder simulation waveform](Verilog-Adders%28GITHUB%29/4.BCD_adder_behav/bcd_simulation.png)
 
 ## Tools
 - Verilog HDL
