@@ -27,8 +27,8 @@ Each folder contains the source code, simulation waveform and elaborated schemat
 ![BCD adder simulation waveform](Verilog-Adders%28GITHUB%29/4.BCD_adder_behav/bcd_simulation.png)
 
 ### Priority Encoder Results
-![Priority encoder schematic](Combinational-Circuits/03_priority_encoder/schematic.png)
-![Priority encoder waveform](Combinational-Circuits/03_priority_encoder/waveform.png)
+![Priority encoder schematic](Verilog-Combinational%28GITHUB%29/03_priority_encoder/schematic)
+![Priority encoder waveform](Verilog-Combinational%28GITHUB%29/03_priority_encoder/simulation)
 
 
 
