@@ -1,8 +1,8 @@
-# Adder Designs in Verilog: Half Adder to BCD Adder
+# Combinational circuit design in Verilog
 
-Combinational adder circuits written in Verilog HDL and simulated in AMD Vivado.
+Combinational circuits from adders to Decoders written in Verilog HDL and simulated in AMD Vivado.
 
-## Designs
+## Adder Designs
 
 | Folder | Design | Function |
 |---|---|---|
@@ -11,15 +11,27 @@ Combinational adder circuits written in Verilog HDL and simulated in AMD Vivado.
 | 3.Ripple_carry_adder_behav | Ripple carry adder | Adds multi-bit numbers by passing the carry from stage to stage |
 | 4.BCD_adder_behav | BCD adder | Adds two decimal digits and adds 6 when the sum exceeds 9 |
 
-Each folder contains the source code, testbench, simulation waveform and elaborated schematic.
+## Combinational Circuits
+
+| Folder | Design | Function |
+|---|---|---|
+| 01_mux | Multiplexer | Selects one of several inputs and sends it to the output |
+| 02_demux | Demultiplexer | Routes one input to one of several outputs |
+| 03_priority_encoder | Priority encoder | Outputs the binary code of the highest-priority active input |
+| 04_decoder | Decoder | Activates one output line based on the binary input |
+
+Each folder contains the source code, simulation waveform and elaborated schematic.
 
 ## BCD Adder Results
-
-### Elaborated Schematic
 ![BCD adder elaborated schematic](Verilog-Adders%28GITHUB%29/4.BCD_adder_behav/bcd_schematic_behavioural_type.png)
-
-### Simulation Waveform
 ![BCD adder simulation waveform](Verilog-Adders%28GITHUB%29/4.BCD_adder_behav/bcd_simulation.png)
+
+### Priority Encoder Results
+![Priority encoder schematic](Combinational-Circuits/03_priority_encoder/schematic.png)
+![Priority encoder waveform](Combinational-Circuits/03_priority_encoder/waveform.png)
+
+
+
 
 ## Tools
 - Verilog HDL
